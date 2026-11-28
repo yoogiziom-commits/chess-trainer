@@ -3720,6 +3720,12 @@
       }
       this.sparring.gameOver = false;
       this.sparring.hintMove = null;
+      this.sparring.hintCandidates = [];
+      this.sparring.selectedHintIdx = 0;
+      this.sparring.classicSuggestions = [];
+      this.sparring.selectedClassicIdx = 0;
+      if (this.dom.sparringHintBox) this.dom.sparringHintBox.classList.add('hidden');
+      if (this.dom.sparringClassicBox) this.dom.sparringClassicBox.classList.add('hidden');
       this.lastMoveSquares = null;
       this.sparring.evalWhite = this.engine.evaluatePosition();
       this.status = 'playing';
@@ -3870,7 +3876,6 @@
       // Helper: quick check that move doesn't immediately hang the moved piece
       const isSafeMove = (m) => {
         const snap = this.engine._applyRawMove(m);
-        const toCoords = window.ChessEngine ? null : null;
         const files = 'abcdefgh';
         const c = files.indexOf(m.to[0]);
         const r = 8 - parseInt(m.to[1], 10);
@@ -3880,11 +3885,131 @@
         return !attacked || defended;
       };
 
+      const PIECE_VAL = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 100 };
+      const addedMoves = new Set();
+      const pushPrinciple = (item) => {
+        const uci = item.move.from + item.move.to;
+        if (addedMoves.has(uci)) return;
+        addedMoves.add(uci);
+        principles.push(item);
+      };
+
+      // 2.0 Mate in 1 or Discovered Check!
+      for (const m of legal) {
+        const snap = this.engine._applyRawMove(m);
+        const oppInCheck = this.engine.inCheck(opp);
+        const isMate = oppInCheck && this.engine.getLegalMoves().length === 0;
+        this.engine._undoRawMove(snap);
+
+        if (isMate) {
+          const san = this.engine.moveToSan(m);
+          pushPrinciple({
+            kind: 'principle',
+            titlePl: 'Mat w 1 ruchu!',
+            titleEn: 'Checkmate in 1!',
+            move: { from: m.from, to: m.to },
+            san,
+            lineSan: [san],
+            descPl: `Natychmiastowy szach-mat ruchem ${san}!`,
+            descEn: `Immediate checkmate with ${san}!`
+          });
+          break;
+        }
+      }
+
+      // 2.1 Tactical Fork (attacks 2+ valuable or undefended enemy pieces safely)
+      for (const m of legal) {
+        if (!isSafeMove(m)) continue;
+        const snap = this.engine._applyRawMove(m);
+        const targets = this.engine.analyzePieceTargets(m.to);
+        const oppInCheck = this.engine.inCheck(opp);
+        this.engine._undoRawMove(snap);
+
+        const highTargets = (targets.attackedEnemies || []).filter(
+          (t) => PIECE_VAL[t.piece] >= 3 || t.piece === 'k'
+        );
+        if (highTargets.length >= 2 || (oppInCheck && highTargets.length >= 1 && m.piece !== 'q')) {
+          const san = this.engine.moveToSan(m);
+          pushPrinciple({
+            kind: 'principle',
+            titlePl: oppInCheck ? 'Widełki z szachem!' : 'Widełki taktyczne!',
+            titleEn: oppInCheck ? 'Royal Fork with Check!' : 'Tactical Fork!',
+            move: { from: m.from, to: m.to },
+            san,
+            lineSan: [san],
+            descPl: `Klasyczny motyw widełek: ruch ${san} atakuje jednocześnie kilka cennych celów!`,
+            descEn: `Classic fork motif: ${san} attacks multiple valuable targets at once!`
+          });
+          break;
+        }
+      }
+
+      // 2.2 Pin / X-Ray Skewer (using analyzePieceTargets().pinsOrXrays!)
+      for (const m of legal) {
+        if (!['b', 'r', 'q'].includes(m.piece) || !isSafeMove(m)) continue;
+        const snap = this.engine._applyRawMove(m);
+        const targets = this.engine.analyzePieceTargets(m.to);
+        this.engine._undoRawMove(snap);
+
+        if (targets.pinsOrXrays && targets.pinsOrXrays.length > 0) {
+          const pin = targets.pinsOrXrays[0];
+          const san = this.engine.moveToSan(m);
+          pushPrinciple({
+            kind: 'principle',
+            titlePl: 'Związanie / Szpilka!',
+            titleEn: 'Pin / Skewer!',
+            move: { from: m.from, to: m.to },
+            san,
+            lineSan: [san],
+            descPl: `Klasyczne związanie / szpilka: ${san} wiąże figurę na ${pin.pinned} z cennym celem na ${pin.behind}!`,
+            descEn: `Classic pin/skewer: ${san} pins ${pin.pinned} against ${pin.behind}!`
+          });
+          break;
+        }
+      }
+
+      // 2.3 Free / Winning Capture
+      const winCap = legal.find(
+        (m) => m.captured && (PIECE_VAL[m.captured] > PIECE_VAL[m.piece] || isSafeMove(m))
+      );
+      if (winCap) {
+        const san = this.engine.moveToSan(winCap);
+        pushPrinciple({
+          kind: 'principle',
+          titlePl: 'Zbicie korzystne / niebroniona figura',
+          titleEn: 'Winning / Free Capture',
+          move: { from: winCap.from, to: winCap.to },
+          san,
+          lineSan: [san],
+          descPl: `Zdobądź materiał czystym biciem ${san}!`,
+          descEn: `Win material cleanly with ${san}!`
+        });
+      }
+
+      // 2.4 Rook on the 7th (or 2nd) rank
+      const seventhRank = turn === 'w' ? '7' : '2';
+      const rook7th = legal.find(
+        (m) => m.piece === 'r' && m.to[1] === seventhRank && m.from[1] !== seventhRank && isSafeMove(m)
+      );
+      if (rook7th) {
+        const san = this.engine.moveToSan(rook7th);
+        pushPrinciple({
+          kind: 'principle',
+          titlePl: 'Wieża na 7. linii!',
+          titleEn: 'Rook on the 7th Rank!',
+          move: { from: rook7th.from, to: rook7th.to },
+          san,
+          lineSan: [san],
+          descPl: `Klasyczny motyw strategiczny: wtargnięcie wieżą na przedostatnią linię (${san}) paraliżuje rywala!`,
+          descEn: `Classic strategic motif: invading the 7th rank with ${san} paralyzes the opponent!`
+        });
+      }
+
       // 2a. Castling (King Safety)
       const castleMove = legal.find((m) => m.isCastle);
       if (castleMove) {
         const san = this.engine.moveToSan(castleMove);
-        principles.push({
+        pushPrinciple({
           kind: 'principle',
           titlePl: 'Bezpieczeństwo króla (Roszada)',
           titleEn: 'King Safety (Castling)',
@@ -3907,7 +4032,7 @@
       );
       if (devMove) {
         const san = this.engine.moveToSan(devMove);
-        principles.push({
+        pushPrinciple({
           kind: 'principle',
           titlePl: 'Rozwój lekkiej figury',
           titleEn: 'Develop a Minor Piece',
@@ -3936,7 +4061,7 @@
         );
         if (rookFileMove) {
           const san = this.engine.moveToSan(rookFileMove);
-          principles.push({
+          pushPrinciple({
             kind: 'principle',
             titlePl: 'Zajmij otwartą linię wieżą',
             titleEn: 'Claim the Open File',
@@ -3949,7 +4074,37 @@
         }
       }
 
-      // 2d. Endgame King Activation (when few pieces remain)
+      // 2d. Passed Pawn Push
+      const passedPawnMove = legal.find((m) => {
+        if (m.piece !== 'p' || !isSafeMove(m)) return false;
+        const c = files.indexOf(m.to[0]);
+        const r = 8 - parseInt(m.to[1], 10);
+        const dir = turn === 'w' ? -1 : 1;
+        for (let rr = r + dir; rr >= 0 && rr < 8; rr += dir) {
+          for (let dc = -1; dc <= 1; dc++) {
+            const cc = c + dc;
+            if (cc < 0 || cc > 7) continue;
+            const p = this.engine.board[rr][cc];
+            if (p && p.type === 'p' && p.color === opp) return false;
+          }
+        }
+        return true;
+      });
+      if (passedPawnMove) {
+        const san = this.engine.moveToSan(passedPawnMove);
+        pushPrinciple({
+          kind: 'principle',
+          titlePl: 'Marsz wolnego pionka!',
+          titleEn: 'Push the Passed Pawn!',
+          move: { from: passedPawnMove.from, to: passedPawnMove.to },
+          san,
+          lineSan: [san],
+          descPl: `Klasyczna zasada: Wolne pionki trzeba pchać — zagraj ${san}!`,
+          descEn: `Classic principle: Passed pawns must be pushed — play ${san}!`
+        });
+      }
+
+      // 2e. Endgame King Activation (when few pieces remain)
       let nonPawnCount = 0;
       for (let r = 0; r < 8; r++) {
         for (let c = 0; c < 8; c++) {
@@ -3963,7 +4118,7 @@
         );
         if (kingCenterMove) {
           const san = this.engine.moveToSan(kingCenterMove);
-          principles.push({
+          pushPrinciple({
             kind: 'principle',
             titlePl: 'Aktywizacja króla w końcówce',
             titleEn: 'Endgame King Activation',
@@ -3976,7 +4131,7 @@
         }
       }
 
-      return principles.slice(0, 3);
+      return principles.slice(0, 5);
     }
 
     _updateClassicButtonState() {
