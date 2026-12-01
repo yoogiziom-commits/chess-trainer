@@ -493,6 +493,7 @@
       return [
         ...window.PUZZLES,
         ...(window.OPENING_TRAPS || []),
+        ...(window.MAGNUS_ATTACKS || []),
         ...(window.WIN_MATERIAL_PUZZLES || []),
         ...(window.DEFENSE_PUZZLES || []),
         ...(window.FAMOUS_GAMES || []),
@@ -511,6 +512,7 @@
 
     _getPool() {
       if (this.mode === 'openings') return window.OPENING_TRAPS || [];
+      if (this.mode === 'magnus') return window.MAGNUS_ATTACKS || [];
       if (this.mode === 'material') return window.WIN_MATERIAL_PUZZLES || [];
       if (this.mode === 'defense') return window.DEFENSE_PUZZLES || [];
       if (this.mode === 'famous') return window.FAMOUS_GAMES || [];
@@ -538,7 +540,8 @@
           'woodpecker',
           'vision',
           'evalquiz',
-          'kotov'
+          'kotov',
+          'magnus'
         ].includes(newMode)
       )
         return;
@@ -584,6 +587,9 @@
       }
       if (this.dom.modeKotovTab) {
         this.dom.modeKotovTab.classList.toggle('active', this.mode === 'kotov');
+      }
+      if (this.dom.modeMagnusTab) {
+        this.dom.modeMagnusTab.classList.toggle('active', this.mode === 'magnus');
       }
 
       const isSparringLike = this._isSparringLikeMode();
@@ -759,6 +765,8 @@
         modeVisionTab: document.getElementById('modeVisionTab'),
         modeEvalQuizTab: document.getElementById('modeEvalQuizTab'),
         modeKotovTab: document.getElementById('modeKotovTab'),
+        modeMagnusTab: document.getElementById('modeMagnusTab'),
+        modeMagnusText: document.getElementById('modeMagnusText'),
         woodpeckerPanel: document.getElementById('woodpeckerPanel'),
         woodpeckerCountVal: document.getElementById('woodpeckerCountVal'),
         woodpeckerNextBtn: document.getElementById('woodpeckerNextBtn'),
@@ -1026,6 +1034,9 @@
       }
       if (this.dom.modeKotovTab) {
         this.dom.modeKotovTab.addEventListener('click', () => this.setMode('kotov'));
+      }
+      if (this.dom.modeMagnusTab) {
+        this.dom.modeMagnusTab.addEventListener('click', () => this.setMode('magnus'));
       }
       if (this.dom.woodpeckerNextBtn) {
         this.dom.woodpeckerNextBtn.addEventListener('click', () => this._loadWoodpeckerNext());

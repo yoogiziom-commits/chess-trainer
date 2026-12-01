@@ -14740,6 +14740,2031 @@
     }
   ];
 
+  const MAGNUS_ATTACKS = [
+    {
+      "id": "mj-01",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 8,
+      "difficulty": "easy",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+      "solution": [
+        "d1e2",
+        "f7f6",
+        "e2h5",
+        "g7g6",
+        "e5g6",
+        "h8g8",
+        "g6h4",
+        "g8g6",
+        "h4g6",
+        "d8e7",
+        "g6e7",
+        "e8e7",
+        "h5h7",
+        "e7e6",
+        "h7e4"
+      ],
+      "title": {
+        "en": "Magnus Jr. #1: Petrov Trap & Qh5+ Raid!",
+        "pl": "Magnus Jr. #1: Pułapka Petrova i wbicie Hh5+!"
+      },
+      "hint": {
+        "en": "Your Coddy game! Pin the knight with 4. Qe2!, then crush ...f6?? with 5. Qh5+! g6 6. Nxg6!",
+        "pl": "Twoja partia z Coddy! Zwiąż skoczka ruchem 4. He2!, a po ...f6?? wbij się 5. Hh5+! g6 6. Sxg6!"
+      },
+      "explanation": {
+        "en": "Your Coddy game! Pin the knight with 4. Qe2!, then crush ...f6?? with 5. Qh5+! g6 6. Nxg6!",
+        "pl": "Twoja partia z Coddy! Zwiąż skoczka ruchem 4. He2!, a po ...f6?? wbij się 5. Hh5+! g6 6. Sxg6!"
+      }
+    },
+    {
+      "id": "mj-02",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 7,
+      "difficulty": "hard",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkbnr/ppp2ppp/2n5/4P3/2p1P3/8/PP3PPP/RNBQKBNR w KQkq - 1 5",
+      "solution": [
+        "d1d8",
+        "e8d8",
+        "g1f3",
+        "f7f6",
+        "f1c4",
+        "f6e5",
+        "b1c3",
+        "f8b4",
+        "c1g5",
+        "d8d7",
+        "a1d1",
+        "d7e8",
+        "f3e5"
+      ],
+      "title": {
+        "en": "Magnus Jr. #2: QGA Central Punisher (Qxd8+ Bg5+ Rd1+)",
+        "pl": "Magnus Jr. #2: Kara w QGA (Hxd8+ Gg5+ Wd1+)"
+      },
+      "hint": {
+        "en": "Your 2nd Coddy game! Strip castling (Qxd8+), develop with tempo checks (Bg5+, Rd1+), and win e5!",
+        "pl": "Twoja 2. partia z Coddy! Pozbaw króla roszady (Hxd8+), szybko rozwiń figury z szachami (Gg5+, Wd1+) i zbij e5!"
+      },
+      "explanation": {
+        "en": "Your 2nd Coddy game! Strip castling (Qxd8+), develop with tempo checks (Bg5+, Rd1+), and win e5!",
+        "pl": "Twoja 2. partia z Coddy! Pozbaw króla roszady (Hxd8+), szybko rozwiń figury z szachami (Gg5+, Wd1+) i zbij e5!"
+      }
+    },
+    {
+      "id": "mj-03",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pppp2pp/5p2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3",
+      "solution": [
+        "f3e5",
+        "f6e5",
+        "d1h5",
+        "g7g6",
+        "h5e5",
+        "d8e7",
+        "e5h8"
+      ],
+      "title": {
+        "en": "Damiano Defense: Killer Nxe5! & Qh5+!",
+        "pl": "Obrona Damiano: Zabójcze Sxe5! i wbicie Hh5+!"
+      },
+      "hint": {
+        "en": "Punish ...f6?? with 3. Nxe5! fxe5 4. Qh5+! g6 5. Qxe5+ winning the h8-rook!",
+        "pl": "Po błędzie ...f6?? poświęć skoczka 3. Sxe5!, a potem wbij się hetmanem 4. Hh5+! i wygraj wieżę h8!"
+      },
+      "explanation": {
+        "en": "Punish ...f6?? with 3. Nxe5! fxe5 4. Qh5+! g6 5. Qxe5+ winning the h8-rook!",
+        "pl": "Po błędzie ...f6?? poświęć skoczka 3. Sxe5!, a potem wbij się hetmanem 4. Hh5+! i wygraj wieżę h8!"
+      }
+    },
+    {
+      "id": "mj-04",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppp1ppp/8/4N3/4n3/8/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+      "solution": [
+        "d1e2",
+        "e4f6",
+        "e5c6",
+        "f8e7",
+        "c6d8"
+      ],
+      "title": {
+        "en": "Petrov: Discovered Check Nc6+ Winning the Queen!",
+        "pl": "Petrov: Szach z odsłonięcia Sc6+ wygrywający hetmana!"
+      },
+      "hint": {
+        "en": "Play 4. Qe2! When the knight retreats to f6, strike with 5. Nc6+! winning the queen!",
+        "pl": "Zagraj 4. He2! Jeśli skoczek wróci na f6, uderz 5. Sc6+! — szach z odsłonięcia wygrywa hetmana!"
+      },
+      "explanation": {
+        "en": "Play 4. Qe2! When the knight retreats to f6, strike with 5. Nc6+! winning the queen!",
+        "pl": "Zagraj 4. He2! Jeśli skoczek wróci na f6, uderz 5. Sc6+! — szach z odsłonięcia wygrywa hetmana!"
+      }
+    },
+    {
+      "id": "mj-05",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 2 3",
+      "solution": [
+        "d1h5",
+        "g7g6",
+        "h5e5",
+        "d8e7",
+        "e5h8"
+      ],
+      "title": {
+        "en": "f7 Raid: Queen Invasion Qh5+ after ...g6?",
+        "pl": "Atak na f7: Wbicie hetmanem Hh5+ po ...g6?"
+      },
+      "hint": {
+        "en": "Invade with 3. Qh5! After ...g6?? play 4. Qxe5+! forking the king and h8-rook!",
+        "pl": "Wbij się hetmanem 3. Hh5! Po chciwym ...g6?? zbij 4. Hxe5+! z widełkami na króla i wieżę h8!"
+      },
+      "explanation": {
+        "en": "Invade with 3. Qh5! After ...g6?? play 4. Qxe5+! forking the king and h8-rook!",
+        "pl": "Wbij się hetmanem 3. Hh5! Po chciwym ...g6?? zbij 4. Hxe5+! z widełkami na króla i wieżę h8!"
+      }
+    },
+    {
+      "id": "mj-06",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "medium",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pppp3p/5p2/6p1/2B1Pp2/5N2/PPPP2PP/RNBQK2R w KQkq - 0 5",
+      "solution": [
+        "f3g5",
+        "f6g5",
+        "d1h5",
+        "e8e7",
+        "h5f7",
+        "e7d6",
+        "f7d5"
+      ],
+      "title": {
+        "en": "King’s Gambit: Classic Qh5+ Invasion!",
+        "pl": "Gambit Królewski: Klasyczne wbicie Hh5+!"
+      },
+      "hint": {
+        "en": "Sacrifice Nxg5! against ...f6?? and invade with Qh5+! Qf7+! Qd5+!",
+        "pl": "Po ...f6?? poświęć skoczka Sxg5! i wbij się hetmanem Hh5+! na odsłoniętego króla!"
+      },
+      "explanation": {
+        "en": "Sacrifice Nxg5! against ...f6?? and invade with Qh5+! Qf7+! Qd5+!",
+        "pl": "Po ...f6?? poświęć skoczka Sxg5! i wbij się hetmanem Hh5+! na odsłoniętego króla!"
+      }
+    },
+    {
+      "id": "mj-07",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "medium",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk2r/ppp1bppp/2n5/3n2N1/2Bp4/8/PPP2PPP/RNBQ1RK1 w kq - 2 8",
+      "solution": [
+        "g5f7",
+        "e8f7",
+        "d1f3"
+      ],
+      "title": {
+        "en": "Lolli Attack (Italian): Fast d4 & Qf3 Raid!",
+        "pl": "Atak Lolli (Włoska): Szybkie d4 i wbicie Hf3!"
+      },
+      "hint": {
+        "en": "Sacrifice Nxf7! and invade with Qf3+!, pinning the d5-knight to the king!",
+        "pl": "Poświęć skoczka Sxf7! i wbij się hetmanem Hf3+!, wiążąc skoczka d5 z królem!"
+      },
+      "explanation": {
+        "en": "Sacrifice Nxf7! and invade with Qf3+!, pinning the d5-knight to the king!",
+        "pl": "Poświęć skoczka Sxf7! i wbij się hetmanem Hf3+!, wiążąc skoczka d5 z królem!"
+      }
+    },
+    {
+      "id": "mj-08",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "medium",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkb1r/pppn1ppp/5n2/3p2B1/3P4/2N5/PP2PPPP/R2QKBNR w KQkq - 0 6",
+      "solution": [
+        "c3d5",
+        "f6d5",
+        "g5d8",
+        "f8b4",
+        "d1d2",
+        "b4d2",
+        "e1d2"
+      ],
+      "title": {
+        "en": "Qb3 Double Attack on b7 & f7 (QGD)",
+        "pl": "Wbicie Hb3 na b7 i f7 (Gambit Hetmański)"
+      },
+      "hint": {
+        "en": "Classic QGD trap: after Nxd5 Nxd5 Bxd8, Black plays Bb4+! winning a piece!",
+        "pl": "Klasyczna pułapka QGD: 6. Sxd5?? przegrywa przez 6... Sxd5! 7. Gxd8 Gb4+! (zobacz jak działa kontra!)."
+      },
+      "explanation": {
+        "en": "Classic QGD trap: after Nxd5 Nxd5 Bxd8, Black plays Bb4+! winning a piece!",
+        "pl": "Klasyczna pułapka QGD: 6. Sxd5?? przegrywa przez 6... Sxd5! 7. Gxd8 Gb4+! (zobacz jak działa kontra!)."
+      }
+    },
+    {
+      "id": "mj-09",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 5,
+      "difficulty": "medium",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "solution": [
+        "f3d4",
+        "d8h4",
+        "b1c3",
+        "f8b4",
+        "f1e2",
+        "h4e4",
+        "d4b5",
+        "b4c3",
+        "b2c3"
+      ],
+      "title": {
+        "en": "Scotch Game: Fast Qh5+ & e5 Pressure",
+        "pl": "Partia Szkocka: Wbicie Hh5+ i presja na e5"
+      },
+      "hint": {
+        "en": "Aggressive Black queen raid 4... Qh4!, immediately pressuring e4!",
+        "pl": "Agresywne wbicie czarnym hetmanem 4... Hh4!, atakując od razu pionka e4!"
+      },
+      "explanation": {
+        "en": "Aggressive Black queen raid 4... Qh4!, immediately pressuring e4!",
+        "pl": "Agresywne wbicie czarnym hetmanem 4... Hh4!, atakując od razu pionka e4!"
+      }
+    },
+    {
+      "id": "mj-10",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkb1r/ppp2ppp/5n2/3pp3/4P3/1PNP4/1PP2PPP/R1BQK1NR w KQkq d6 0 7",
+      "solution": [
+        "e4d5",
+        "f6d5",
+        "d1h5"
+      ],
+      "title": {
+        "en": "Vienna Game: Qh5+ Invasion & f7 Strike",
+        "pl": "Partia Wiedeńska: Wbicie Hh5+ i ofiara na f7"
+      },
+      "hint": {
+        "en": "Open the center with exd5 and invade with Qh5!, hitting e5 and f7!",
+        "pl": "Otwórz centrum exd5 i wbij się hetmanem Hh5!, atakując jednocześnie e5 i pole f7!"
+      },
+      "explanation": {
+        "en": "Open the center with exd5 and invade with Qh5!, hitting e5 and f7!",
+        "pl": "Otwórz centrum exd5 i wbij się hetmanem Hh5!, atakując jednocześnie e5 i pole f7!"
+      }
+    },
+    {
+      "id": "mj-11",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 5,
+      "difficulty": "hard",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "solution": [
+        "d1d4",
+        "b8c6",
+        "f1b5",
+        "c8d7",
+        "b5c6",
+        "d7c6",
+        "b1c3",
+        "g8f6",
+        "c1g5"
+      ],
+      "title": {
+        "en": "Sicilian: Central Qd4 & g7 Raid",
+        "pl": "Sycylijska: Wbicie Hd4 i atak na g7"
+      },
+      "hint": {
+        "en": "Recapture with 4. Qxd4!, pin with Bb5, and launch a rapid piece attack!",
+        "pl": "Odbij hetmanem 4. Hxd4!, zwiąż skoczka Gb5 i zbuduj błyskawiczny atak figurami!"
+      },
+      "explanation": {
+        "en": "Recapture with 4. Qxd4!, pin with Bb5, and launch a rapid piece attack!",
+        "pl": "Odbij hetmanem 4. Hxd4!, zwiąż skoczka Gb5 i zbuduj błyskawiczny atak figurami!"
+      }
+    },
+    {
+      "id": "mj-12",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 6,
+      "difficulty": "hard",
+      "openingFamily": "Magnus Jr.",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3",
+      "solution": [
+        "b1c3",
+        "d5a5",
+        "d2d4",
+        "c7c6",
+        "g1f3",
+        "c8g4",
+        "h2h3",
+        "g4f3",
+        "d1f3",
+        "g8f6",
+        "c1d2"
+      ],
+      "title": {
+        "en": "Scandinavian: Punishing Early Queen Raids",
+        "pl": "Skandynawska: Kara za wczesne wyjście hetmana"
+      },
+      "hint": {
+        "en": "Gain relentless tempo on Black’s queen (Nc3, d4, Nf3, h3, Qxf3)!",
+        "pl": "Zdobywaj tempa na czarnym hetmanie (Sc3, d4, Sf3, h3, Hxf3) i przejmij pełną inicjatywę!"
+      },
+      "explanation": {
+        "en": "Gain relentless tempo on Black’s queen (Nc3, d4, Nf3, h3, Qxf3)!",
+        "pl": "Zdobywaj tempa na czarnym hetmanie (Sc3, d4, Sf3, h3, Hxf3) i przejmij pełną inicjatywę!"
+      }
+    },
+    {
+      "id": "mj-13",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkbnr/pp1npppp/2p5/8/3PN3/8/PPP2PPP/R1BQKBNR w KQkq - 1 5",
+      "solution": [
+        "d1e2",
+        "g8f6",
+        "e4d6"
+      ],
+      "title": {
+        "en": "Chernev #1: Keres – Arlamowski (6-Move Caro-Kann!)",
+        "pl": "Chernev #1: Keres – Arlamowski (Caro-Kann 6 ruchów!)"
+      },
+      "hint": {
+        "en": "Paul Keres’ famous 1950 miniature: 5. Qe2! pins e7, setting up 6. Nd6#!",
+        "pl": "Słynna miniatura Paula Keresa (1950): 5. He2! wiąże pionka e7, a po 5... Sgf6?? następuje 6. Sd6#!"
+      },
+      "explanation": {
+        "en": "Paul Keres’ famous 1950 miniature: 5. Qe2! pins e7, setting up 6. Nd6#!",
+        "pl": "Słynna miniatura Paula Keresa (1950): 5. He2! wiąże pionka e7, a po 5... Sgf6?? następuje 6. Sd6#!"
+      }
+    },
+    {
+      "id": "mj-14",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppppppp/5n2/8/3P4/8/PPPNPPPP/R1BQKBNR b KQkq - 2 2",
+      "solution": [
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "h2h3",
+        "g4e3"
+      ],
+      "title": {
+        "en": "Chernev #2: Gibaud – Lazard (4-Move Queen Trap!)",
+        "pl": "Chernev #2: Gibaud – Lazard (4-ruchowa pułapka na hetmana!)"
+      },
+      "hint": {
+        "en": "Paris 1924: 2... e5! 3. dxe5 Ng4 4. h3 Ne3!! traps White’s queen!",
+        "pl": "Jedna z najsłynniejszych miniatur w historii (Paryż 1924): 2... e5! 3. dxe5 Sg4 4. h3 Se3!! łapie hetmana!"
+      },
+      "explanation": {
+        "en": "Paris 1924: 2... e5! 3. dxe5 Ng4 4. h3 Ne3!! traps White’s queen!",
+        "pl": "Jedna z najsłynniejszych miniatur w historii (Paryż 1924): 2... e5! 3. dxe5 Sg4 4. h3 Se3!! łapie hetmana!"
+      }
+    },
+    {
+      "id": "mj-15",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR w kq - 0 9",
+      "solution": [
+        "d3d8",
+        "e8d8",
+        "d2g5",
+        "d8c7",
+        "g5d8"
+      ],
+      "title": {
+        "en": "Chernev #3: Réti – Tartakower (Queen Sacrifice Qd8+!)",
+        "pl": "Chernev #3: Réti – Tartakower (Ofiara hetmana Hd8+!)"
+      },
+      "hint": {
+        "en": "Vienna 1910: Sacrifice the queen 9. Qd8+!! then double check 10. Bg5+! and Bd8#!",
+        "pl": "Wiedeń 1910: Poświęć hetmana 9. Hd8+!! i daj podwójnego szacha 10. Gg5+! z matem Gd8#!"
+      },
+      "explanation": {
+        "en": "Vienna 1910: Sacrifice the queen 9. Qd8+!! then double check 10. Bg5+! and Bd8#!",
+        "pl": "Wiedeń 1910: Poświęć hetmana 9. Hd8+!! i daj podwójnego szacha 10. Gg5+! z matem Gd8#!"
+      }
+    },
+    {
+      "id": "mj-16",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r2qkbnr/ppp2ppp/2np4/4p2b/2B1P3/2N2N1P/PPPP1PP1/R1BQK2R w KQkq - 1 6",
+      "solution": [
+        "f3e5",
+        "h5d1",
+        "c4f7",
+        "e8e7",
+        "c3d5"
+      ],
+      "title": {
+        "en": "Chernev #4: Arnold – Hanauer (Rapid f7 Mate)",
+        "pl": "Chernev #4: Arnold – Hanauer (Szybki mat na f7)"
+      },
+      "hint": {
+        "en": "Classic Légal motif: sacrifice the queen with Nxe5! and mate with Bxf7+ and Nd5#!",
+        "pl": "Klasyczny motyw Légala: poświęć hetmana Sxe5! i daj mata 3 lekkimi figurami (Gxf7+, Sd5#)!"
+      },
+      "explanation": {
+        "en": "Classic Légal motif: sacrifice the queen with Nxe5! and mate with Bxf7+ and Nd5#!",
+        "pl": "Klasyczny motyw Légala: poświęć hetmana Sxe5! i daj mata 3 lekkimi figurami (Gxf7+, Sd5#)!"
+      }
+    },
+    {
+      "id": "mj-17",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rn1qk1nr/ppp2pbp/3p4/6p1/2BPPpb1/5N2/PPP3PP/RNBQ1RK1 w kq - 1 7",
+      "solution": [
+        "c2c3",
+        "h7h6",
+        "d1b3"
+      ],
+      "title": {
+        "en": "Chernev #5: Morphy – Amateur (d6 & f7 Invasion)",
+        "pl": "Chernev #5: Morphy – Amator (Wbicie na d6 i f7)"
+      },
+      "hint": {
+        "en": "Paul Morphy reinforces the center and invades with Qb3!, hitting both f7 and b7!",
+        "pl": "Paul Morphy buduje centrum (c3) i wbija się hetmanem Hb3!, atakując jednocześnie f7 i b7!"
+      },
+      "explanation": {
+        "en": "Paul Morphy reinforces the center and invades with Qb3!, hitting both f7 and b7!",
+        "pl": "Paul Morphy buduje centrum (c3) i wbija się hetmanem Hb3!, atakując jednocześnie f7 i b7!"
+      }
+    },
+    {
+      "id": "mj-18",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk2r/pppp1ppp/2n4n/2b3N1/2BpP3/8/PPP2PPP/RNBQK2R w KQkq - 4 6",
+      "solution": [
+        "g5f7",
+        "h6f7",
+        "c4f7",
+        "e8f7",
+        "d1h5",
+        "g7g6",
+        "h5c5"
+      ],
+      "title": {
+        "en": "Chernev #6: Blackburne – Amateur (Scotch Qh5+ Raid)",
+        "pl": "Chernev #6: Blackburne – Amator (Wbicie Hh5+ w Szkockiej)"
+      },
+      "hint": {
+        "en": "Sacrifice on f7 (Nxf7, Bxf7+), then fork king and c5-bishop with Qh5+!",
+        "pl": "Poświęć na f7 (Sxf7, Gxf7+), a potem wbij się hetmanem Hh5+! z podwójnym atakiem na króla i gońca c5!"
+      },
+      "explanation": {
+        "en": "Sacrifice on f7 (Nxf7, Bxf7+), then fork king and c5-bishop with Qh5+!",
+        "pl": "Poświęć na f7 (Sxf7, Gxf7+), a potem wbij się hetmanem Hh5+! z podwójnym atakiem na króla i gońca c5!"
+      }
+    },
+    {
+      "id": "mj-19",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 5,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/8/3n4/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+      "solution": [
+        "e2e4",
+        "d5f6",
+        "b1c3",
+        "e7e5",
+        "d4e5",
+        "d8d1",
+        "e1d1",
+        "f6g4",
+        "g1h3"
+      ],
+      "title": {
+        "en": "Chernev #7: Marshall – Amateur (Center King Assault)",
+        "pl": "Chernev #7: Marshall – Amator (Atak na króla w centrum)"
+      },
+      "hint": {
+        "en": "Seize the full center with e4!, develop Nc3, and dominate space!",
+        "pl": "Zajmij całe centrum ruchem e4!, rozwiń Sc3 i zdominuj przestrzeń!"
+      },
+      "explanation": {
+        "en": "Seize the full center with e4!, develop Nc3, and dominate space!",
+        "pl": "Zajmij całe centrum ruchem e4!, rozwiń Sc3 i zdominuj przestrzeń!"
+      }
+    },
+    {
+      "id": "mj-20",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqk2r/pppnbppp/4p3/3pP1B1/3P4/2N5/PPP2PPP/R2QKBNR w KQkq - 1 6",
+      "solution": [
+        "h2h4",
+        "e7g5",
+        "h4g5",
+        "d8g5",
+        "g1h3"
+      ],
+      "title": {
+        "en": "Chernev #8: Alekhine – Amateur (French Queen Raid)",
+        "pl": "Chernev #8: Alechin – Amator (Wbicie we Francuskiej)"
+      },
+      "hint": {
+        "en": "The famous Chatard-Alekhine Attack: 6. h4!! opens the h-file and gains tempo with Nh3!",
+        "pl": "Słynny Atak Chatarda-Alechina: 6. h4!! poświęca pionka za otwartą linię h i tempo Sh3 na hetmana!"
+      },
+      "explanation": {
+        "en": "The famous Chatard-Alekhine Attack: 6. h4!! opens the h-file and gains tempo with Nh3!",
+        "pl": "Słynny Atak Chatarda-Alechina: 6. h4!! poświęca pionka za otwartą linię h i tempo Sh3 na hetmana!"
+      }
+    },
+    {
+      "id": "mj-21",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r2qkb1r/pppb1ppp/2np1n2/1B2p3/3PP3/2N2N2/PPP2PPP/R1BQK2R w KQkq - 3 6",
+      "solution": [
+        "e1g1",
+        "f8e7",
+        "f1e1",
+        "e5d4",
+        "f3d4"
+      ],
+      "title": {
+        "en": "Chernev #9: Capablanca – Amateur (Fast d8 Attack)",
+        "pl": "Chernev #9: Capablanca – Amator (Szybki mat na d8)"
+      },
+      "hint": {
+        "en": "Capablanca’s classical Ruy Lopez pressure: O-O, Re1, and central domination!",
+        "pl": "Klasyczna presja Capablanki w Hiszpańskiej: roszada, We1 i dominacja w centrum!"
+      },
+      "explanation": {
+        "en": "Capablanca’s classical Ruy Lopez pressure: O-O, Re1, and central domination!",
+        "pl": "Klasyczna presja Capablanki w Hiszpańskiej: roszada, We1 i dominacja w centrum!"
+      }
+    },
+    {
+      "id": "mj-22",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pp3ppp/3ppn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "solution": [
+        "f1c4",
+        "a7a6",
+        "c4b3",
+        "b7b5",
+        "e1g1"
+      ],
+      "title": {
+        "en": "Chernev #10: Tal – Amateur (Sicilian e6 Pressure)",
+        "pl": "Chernev #10: Tal – Amator (Ofiara w Sycylijskiej na e6)"
+      },
+      "hint": {
+        "en": "Sozin/Tal Attack: aim Bc4-b3 at e6 and prepare a crushing kingside storm!",
+        "pl": "Atak Sozina/Tala: ustaw gońca na c4-b3 celując w słaby punkt e6 i przygotuj f4-f5!"
+      },
+      "explanation": {
+        "en": "Sozin/Tal Attack: aim Bc4-b3 at e6 and prepare a crushing kingside storm!",
+        "pl": "Atak Sozina/Tala: ustaw gońca na c4-b3 celując w słaby punkt e6 i przygotuj f4-f5!"
+      }
+    },
+    {
+      "id": "mj-23",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1P3/PP3PPP/R2QKBNR w KQ - 1 6",
+      "solution": [
+        "g1f3",
+        "b8d7",
+        "f1d3",
+        "b7b6",
+        "e1g1"
+      ],
+      "title": {
+        "en": "Chernev #11: Lasker – Amateur (Attack on h7)",
+        "pl": "Chernev #11: Lasker – Amator (Podwójna ofiara gońców)"
+      },
+      "hint": {
+        "en": "Lasker’s classical QGD attack: Nf3, Bd3 eyeing h7, and castling!",
+        "pl": "Klasyczny układ Laskera w QGD: Sf3, Gd3 celujący w h7 i bezpieczna roszada!"
+      },
+      "explanation": {
+        "en": "Lasker’s classical QGD attack: Nf3, Bd3 eyeing h7, and castling!",
+        "pl": "Klasyczny układ Laskera w QGD: Sf3, Gd3 celujący w h7 i bezpieczna roszada!"
+      }
+    },
+    {
+      "id": "mj-24",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbq1rk1/p1p1bppp/1p2pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQ - 0 7",
+      "solution": [
+        "f1d3",
+        "c8b7",
+        "f3e5"
+      ],
+      "title": {
+        "en": "Chernev #12: Pillsbury – Amateur (The e5 Outpost!)",
+        "pl": "Chernev #12: Pillsbury – Amator (Placówka e5!)"
+      },
+      "hint": {
+        "en": "Pillsbury’s famous Attack: Bd3 followed by planting the monster knight on e5!",
+        "pl": "Słynny Atak Pillsbury’ego: ustaw Gd3 i wbij skoczka na potężną placówkę Se5!"
+      },
+      "explanation": {
+        "en": "Pillsbury’s famous Attack: Bd3 followed by planting the monster knight on e5!",
+        "pl": "Słynny Atak Pillsbury’ego: ustaw Gd3 i wbij skoczka na potężną placówkę Se5!"
+      }
+    },
+    {
+      "id": "mj-25",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 5,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3",
+      "solution": [
+        "f2f4",
+        "d7d5",
+        "f4e5",
+        "f6e4",
+        "g1f3",
+        "c8g4",
+        "d1e2",
+        "e4c5",
+        "d2d4"
+      ],
+      "title": {
+        "en": "Chernev #13: Spielmann – Amateur (Vienna Gambit)",
+        "pl": "Chernev #13: Spielmann – Amator (Gambit w Wiedeńskiej)"
+      },
+      "hint": {
+        "en": "Rudolf Spielmann: strike with 3. f4! in the Vienna, open the f-file, and crush the center!",
+        "pl": "Rudolf Spielmann (Mistrz Ofiary): uderz 3. f4! w Wiedeńskiej, otwórz linię f i zdominuj centrum!"
+      },
+      "explanation": {
+        "en": "Rudolf Spielmann: strike with 3. f4! in the Vienna, open the f-file, and crush the center!",
+        "pl": "Rudolf Spielmann (Mistrz Ofiary): uderz 3. f4! w Wiedeńskiej, otwórz linię f i zdominuj centrum!"
+      }
+    },
+    {
+      "id": "mj-26",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1b1kbnr/pp3ppp/1qn1p3/2ppP3/3P4/2P2N2/PP3PPP/RNBQKB1R w KQkq - 3 6",
+      "solution": [
+        "f1d3",
+        "c5d4",
+        "c3d4",
+        "c8d7",
+        "e1g1"
+      ],
+      "title": {
+        "en": "Chernev #14: Nimzowitsch – Amateur (Blockade & Attack)",
+        "pl": "Chernev #14: Nimzowitsch – Amator (Blokada i atak)"
+      },
+      "hint": {
+        "en": "Nimzowitsch System: Bd3 and O-O — punishing greedy pawn grabs with rapid development!",
+        "pl": "System Nimzowitscha: Gd3 i O-O — jeśli czarne zbiją na d4, białe mają miażdżącą przewagę rozwoju!"
+      },
+      "explanation": {
+        "en": "Nimzowitsch System: Bd3 and O-O — punishing greedy pawn grabs with rapid development!",
+        "pl": "System Nimzowitscha: Gd3 i O-O — jeśli czarne zbiją na d4, białe mają miażdżącą przewagę rozwoju!"
+      }
+    },
+    {
+      "id": "mj-27",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/ppp2ppp/4pn2/8/2pP4/6P1/PP2PPBP/RNBQK1NR w KQkq - 0 5",
+      "solution": [
+        "d1a4",
+        "b8d7",
+        "a4c4"
+      ],
+      "title": {
+        "en": "Chernev #15: Tartakower – Amateur (Catalan Pressure)",
+        "pl": "Chernev #15: Tartakower – Amator (Gambit Kataloński)"
+      },
+      "hint": {
+        "en": "Qa4+! recovers the c4-pawn with tempo while unleashing the g2-bishop!",
+        "pl": "Wbicie hetmanem Ha4+! odzyskuje pionka c4 z tempem i zachowuje potężnego gońca na g2!"
+      },
+      "explanation": {
+        "en": "Qa4+! recovers the c4-pawn with tempo while unleashing the g2-bishop!",
+        "pl": "Wbicie hetmanem Ha4+! odzyskuje pionka c4 z tempem i zachowuje potężnego gońca na g2!"
+      }
+    },
+    {
+      "id": "mj-28",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "medium",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bq1rk1/pppnbppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R w KQ - 3 7",
+      "solution": [
+        "d1c2",
+        "c7c6",
+        "a1d1"
+      ],
+      "title": {
+        "en": "Chernev #16: Rubinstein – Amateur (Central e4 Break)",
+        "pl": "Chernev #16: Rubinstein – Amator (Przełamanie e4)"
+      },
+      "hint": {
+        "en": "Akiba Rubinstein: Qc2 and Rd1 build unstoppable central pressure!",
+        "pl": "Akiba Rubinstein: ustaw hetmana na c2 i wieżę na d1, budując miażdżącą presję w centrum!"
+      },
+      "explanation": {
+        "en": "Akiba Rubinstein: Qc2 and Rd1 build unstoppable central pressure!",
+        "pl": "Akiba Rubinstein: ustaw hetmana na c2 i wieżę na d1, budując miażdżącą presję w centrum!"
+      }
+    },
+    {
+      "id": "mj-29",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk2r/1pppbppp/p1n2n2/4p3/B3P3/5N2/PPPP1PPP/RNBQ1RK1 w kq - 4 6",
+      "solution": [
+        "f1e1",
+        "b7b5",
+        "a4b3",
+        "d7d6",
+        "c2c3"
+      ],
+      "title": {
+        "en": "Chernev #17: Chigorin – Amateur (Ruy Lopez Assault)",
+        "pl": "Chernev #17: Chigorin – Amator (Szybki atak w Hiszpańskiej)"
+      },
+      "hint": {
+        "en": "Chigorin’s classic plan: Re1, Bb3, c3, preparing a dominant d4!",
+        "pl": "Klasyczny plan Chigorina: We1, Gb3, c3 i przygotowanie potężnego d4!"
+      },
+      "explanation": {
+        "en": "Chigorin’s classic plan: Re1, Bb3, c3, preparing a dominant d4!",
+        "pl": "Klasyczny plan Chigorina: We1, Gb3, c3 i przygotowanie potężnego d4!"
+      }
+    },
+    {
+      "id": "mj-30",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R b KQ - 3 6",
+      "solution": [
+        "e7e5",
+        "e1g1",
+        "b8c6",
+        "d4d5"
+      ],
+      "title": {
+        "en": "Chernev #18: Bronstein – Amateur (KID Counterattack)",
+        "pl": "Chernev #18: Bronstein – Amator (Atak Królewsko-Indyjski)"
+      },
+      "hint": {
+        "en": "David Bronstein as Black: strike with 6... e5! and 7... Nc6!",
+        "pl": "David Bronstein czarnymi: uderz 6... e5! i rozwiń 7... Sc6, przejmując inicjatywę na skrzydle królewskim!"
+      },
+      "explanation": {
+        "en": "David Bronstein as Black: strike with 6... e5! and 7... Nc6!",
+        "pl": "David Bronstein czarnymi: uderz 6... e5! i rozwiń 7... Sc6, przejmując inicjatywę na skrzydle królewskim!"
+      }
+    },
+    {
+      "id": "mj-31",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 5,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3",
+      "solution": [
+        "f2f4",
+        "g7g6",
+        "g1f3",
+        "f8g7",
+        "f1b5",
+        "c6d4",
+        "e1g1",
+        "d4b5",
+        "c3b5"
+      ],
+      "title": {
+        "en": "Chernev #19: Spassky – Amateur (Sicilian Storm)",
+        "pl": "Chernev #19: Spassky – Amator (Szturm w Sycylijskiej)"
+      },
+      "hint": {
+        "en": "Spassky’s Grand Prix Attack: 3. f4! Nf3, Bb5, and a direct kingside attack!",
+        "pl": "Atak Grand Prix Spasskiego: 3. f4! Sf3, Gb5 i szybki atak na skrzydle królewskim!"
+      },
+      "explanation": {
+        "en": "Spassky’s Grand Prix Attack: 3. f4! Nf3, Bb5, and a direct kingside attack!",
+        "pl": "Atak Grand Prix Spasskiego: 3. f4! Sf3, Gb5 i szybki atak na skrzydle królewskim!"
+      }
+    },
+    {
+      "id": "mj-32",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "solution": [
+        "f1c4",
+        "e7e6",
+        "c4b3",
+        "b7b5",
+        "e1g1"
+      ],
+      "title": {
+        "en": "Chernev #20: Fischer – Amateur (6. Bc4 vs Najdorf)",
+        "pl": "Chernev #20: Fischer – Amator (Atak 6. Gc4 w Najdorfie)"
+      },
+      "hint": {
+        "en": "Bobby Fischer’s favorite weapon against the Najdorf: 6. Bc4! Bb3 and O-O!",
+        "pl": "Ulubiona broń Bobby’ego Fischera przeciwko Najdorfowi: 6. Gc4! Gb3 i O-O!"
+      },
+      "explanation": {
+        "en": "Bobby Fischer’s favorite weapon against the Najdorf: 6. Bc4! Bb3 and O-O!",
+        "pl": "Ulubiona broń Bobby’ego Fischera przeciwko Najdorfowi: 6. Gc4! Gb3 i O-O!"
+      }
+    },
+    {
+      "id": "mj-33",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbq1rk1/ppp1bppp/4pn2/3p2B1/2PP4/2N1PN2/PP3PPP/R2QKB1R b KQ - 2 6",
+      "solution": [
+        "h7h6",
+        "g5h4",
+        "b7b6",
+        "c4d5"
+      ],
+      "title": {
+        "en": "Chernev #21: Korchnoi – Amateur (QGD Counterplay)",
+        "pl": "Chernev #21: Korchnoi – Amator (Kontratak w QGD)"
+      },
+      "hint": {
+        "en": "Viktor Korchnoi as Black: ...h6 and ...b6 (Tartakower) to activate the c8-bishop!",
+        "pl": "Wiktor Korcznoj czarnymi: zagraj ...h6 i ...b6 (Wariant Tartakowera), aktywizując gońca na b7!"
+      },
+      "explanation": {
+        "en": "Viktor Korchnoi as Black: ...h6 and ...b6 (Tartakower) to activate the c8-bishop!",
+        "pl": "Wiktor Korcznoj czarnymi: zagraj ...h6 i ...b6 (Wariant Tartakowera), aktywizując gońca na b7!"
+      }
+    },
+    {
+      "id": "mj-34",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk2r/pppp1ppp/2nb1n2/1B2p3/8/1P2P3/PBPP1PPP/RN1QK1NR w KQkq - 3 5",
+      "solution": [
+        "b1a3",
+        "e8g8",
+        "a3c4"
+      ],
+      "title": {
+        "en": "Chernev #22: Larsen – Amateur (Flank Attack b3+Bb2)",
+        "pl": "Chernev #22: Larsen – Amator (Skrzydłowy atak b3+Gb2)"
+      },
+      "hint": {
+        "en": "Bent Larsen: 5. Na3! and 6. Nc4! targeting the d6-bishop and e5-pawn!",
+        "pl": "Bent Larsen: 5. Sa3! i 6. Sc4! atakuje gońca d6 i pionka e5!"
+      },
+      "explanation": {
+        "en": "Bent Larsen: 5. Na3! and 6. Nc4! targeting the d6-bishop and e5-pawn!",
+        "pl": "Bent Larsen: 5. Sa3! i 6. Sc4! atakuje gońca d6 i pionka e5!"
+      }
+    },
+    {
+      "id": "mj-35",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk1nr/pppp1ppp/2n5/2b5/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5",
+      "solution": [
+        "c1e3",
+        "d8f6",
+        "c2c3",
+        "g8e7",
+        "f1c4"
+      ],
+      "title": {
+        "en": "Chernev #23: Kasparov – Amateur (Scotch Attack)",
+        "pl": "Chernev #23: Kasparov – Amator (Gambit Szkocki)"
+      },
+      "hint": {
+        "en": "Garry Kasparov in the Scotch: 5. Be3! c3, and Bc4 with total central control!",
+        "pl": "Garri Kasparow w Szkockiej: 5. Ge3! c3 i Gc4 z potężną kontrolą centrum!"
+      },
+      "explanation": {
+        "en": "Garry Kasparov in the Scotch: 5. Be3! c3, and Bc4 with total central control!",
+        "pl": "Garri Kasparow w Szkockiej: 5. Ge3! c3 i Gc4 z potężną kontrolą centrum!"
+      }
+    },
+    {
+      "id": "mj-36",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Chernev Classics",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppn1ppp/4p3/3pP3/3P4/8/PPPN1PPP/R1BQKBNR w KQkq - 1 5",
+      "solution": [
+        "f1d3",
+        "c7c5",
+        "c2c3",
+        "b8c6",
+        "g1e2"
+      ],
+      "title": {
+        "en": "Chernev #24: Tarrasch – Amateur (Central Domination)",
+        "pl": "Chernev #24: Tarrasch – Amator (Presja w centrum)"
+      },
+      "hint": {
+        "en": "Tarrasch French: Bd3, c3, and Ne2 — rock-solid center ready to attack!",
+        "pl": "System Tarrascha we Francuskiej: Gd3, c3 i Se2 — pancerny mur gotowy do ataku na skrzydle królewskim!"
+      },
+      "explanation": {
+        "en": "Tarrasch French: Bd3, c3, and Ne2 — rock-solid center ready to attack!",
+        "pl": "System Tarrascha we Francuskiej: Gd3, c3 i Se2 — pancerny mur gotowy do ataku na skrzydle królewskim!"
+      }
+    },
+    {
+      "id": "mj-37",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 1 5",
+      "solution": [
+        "d2d4",
+        "e5d4",
+        "c3d4",
+        "c5b4",
+        "b1c3",
+        "f6e4",
+        "e1g1"
+      ],
+      "title": {
+        "en": "Greco #1: Classic Italian Qh5+ Raid",
+        "pl": "Greco #1: Klasyczne wbicie Hh5+ w Włoskiej"
+      },
+      "hint": {
+        "en": "Greco’s immortal Italian Attack (1620): 5. d4! Nc3 and 8. O-O! for a crushing attack!",
+        "pl": "Słynny atak Greco (1620): 5. d4! cxd4, Sc3 i poświęcenie pionka e4 ruchem 8. O-O! dla miażdżącego ataku!"
+      },
+      "explanation": {
+        "en": "Greco’s immortal Italian Attack (1620): 5. d4! Nc3 and 8. O-O! for a crushing attack!",
+        "pl": "Słynny atak Greco (1620): 5. d4! cxd4, Sc3 i poświęcenie pionka e4 ruchem 8. O-O! dla miażdżącego ataku!"
+      }
+    },
+    {
+      "id": "mj-38",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppp1ppp/8/4p3/2B1n3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 4",
+      "solution": [
+        "b1c3",
+        "e4c3",
+        "d2c3",
+        "f7f6",
+        "e1g1"
+      ],
+      "title": {
+        "en": "Greco #2: Bishop’s Opening f7 Assault",
+        "pl": "Greco #2: Atak na f7 w Partii Gońcowej"
+      },
+      "hint": {
+        "en": "Boden-Kieseritzky Gambit: 4. Nc3! opens all lines for a devastating attack!",
+        "pl": "Gambit Boden-Kieseritzky: 4. Sc3! otwiera przekątne dla obu gońców i wieży po O-O!"
+      },
+      "explanation": {
+        "en": "Boden-Kieseritzky Gambit: 4. Nc3! opens all lines for a devastating attack!",
+        "pl": "Gambit Boden-Kieseritzky: 4. Sc3! otwiera przekątne dla obu gońców i wieży po O-O!"
+      }
+    },
+    {
+      "id": "mj-39",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkb1r/pppp1ppp/2n2n2/8/2BpP3/5N2/PPP2PPP/RNBQK2R w KQkq - 2 5",
+      "solution": [
+        "e1g1",
+        "f6e4",
+        "f1e1",
+        "d7d5",
+        "c4d5",
+        "d8d5",
+        "b1c3"
+      ],
+      "title": {
+        "en": "Greco #3: Scotch Gambit (O-O & Re1 vs Center King)",
+        "pl": "Greco #3: Gambit Szkocki (O-O i We1 na króla w centrum)"
+      },
+      "hint": {
+        "en": "Castle 5. O-O!, pin with 6. Re1!, and punish the center with Bxd5 + Nc3!",
+        "pl": "Poświęć pionka ruchem 5. O-O!, zwiąż skoczka 6. We1! i ukarz króla w centrum przez Gxd5 + Sc3!"
+      },
+      "explanation": {
+        "en": "Castle 5. O-O!, pin with 6. Re1!, and punish the center with Bxd5 + Nc3!",
+        "pl": "Poświęć pionka ruchem 5. O-O!, zwiąż skoczka 6. We1! i ukarz króla w centrum przez Gxd5 + Sc3!"
+      }
+    },
+    {
+      "id": "mj-40",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkbnr/pppp1ppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4",
+      "solution": [
+        "c2c3",
+        "d4c3",
+        "b1c3",
+        "f8b4",
+        "f1c4"
+      ],
+      "title": {
+        "en": "Greco #4: Göring Gambit (3. c3 & Fast Bc4)",
+        "pl": "Greco #4: Gambit Göringa (3. c3 i szybkie Gc4)"
+      },
+      "hint": {
+        "en": "Göring Gambit: 4. c3! Nxc3 and Bc4 for lightning-fast piece development!",
+        "pl": "Gambit Göringa: 4. c3! Sxc3 i Gc4 — błyskawiczny rozwój wszystkich figur na króla!"
+      },
+      "explanation": {
+        "en": "Göring Gambit: 4. c3! Nxc3 and Bc4 for lightning-fast piece development!",
+        "pl": "Gambit Göringa: 4. c3! Sxc3 i Gc4 — błyskawiczny rozwój wszystkich figur na króla!"
+      }
+    },
+    {
+      "id": "mj-41",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pp1ppppp/8/8/3pP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+      "solution": [
+        "c2c3",
+        "d4c3",
+        "b1c3",
+        "b8c6",
+        "g1f3",
+        "d7d6",
+        "f1c4"
+      ],
+      "title": {
+        "en": "Greco #5: Smith-Morra Gambit vs Sicilian",
+        "pl": "Greco #5: Gambit Smitha-Morry w Sycylijskiej"
+      },
+      "hint": {
+        "en": "Smith-Morra Gambit: 3. c3! Nxc3, Nf3, Bc4 — opening every line against the Sicilian!",
+        "pl": "Gambit Smitha-Morry: 3. c3! Sxc3, Sf3, Gc4 — otwierasz wszystkie linie przeciwko Sycylijskiej!"
+      },
+      "explanation": {
+        "en": "Smith-Morra Gambit: 3. c3! Nxc3, Nf3, Bc4 — opening every line against the Sicilian!",
+        "pl": "Gambit Smitha-Morry: 3. c3! Sxc3, Sf3, Gc4 — otwierasz wszystkie linie przeciwko Sycylijskiej!"
+      }
+    },
+    {
+      "id": "mj-42",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq d6 0 2",
+      "solution": [
+        "e2e4",
+        "d5e4",
+        "b1c3",
+        "g8f6",
+        "f2f3",
+        "e4f3",
+        "g1f3"
+      ],
+      "title": {
+        "en": "Greco #6: Blackmar-Diemer Gambit (1. d4 d5 2. e4!)",
+        "pl": "Greco #6: Gambit Blackmara-Diemera (1. d4 d5 2. e4!)"
+      },
+      "hint": {
+        "en": "Strike 2. e4! Nc3 and 4. f3! to blow open the f-file and diagonals!",
+        "pl": "Uderz 2. e4! Sc3 i 4. f3!, otwierając linię f dla wieży i przekątne dla obu gońców!"
+      },
+      "explanation": {
+        "en": "Strike 2. e4! Nc3 and 4. f3! to blow open the f-file and diagonals!",
+        "pl": "Uderz 2. e4! Sc3 i 4. f3!, otwierając linię f dla wieży i przekątne dla obu gońców!"
+      }
+    },
+    {
+      "id": "mj-43",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/ppppp1pp/8/5p2/3P4/8/PPP1PPPP/RNBQKBNR w KQkq f6 0 2",
+      "solution": [
+        "e2e4",
+        "f5e4",
+        "b1c3",
+        "g8f6",
+        "c1g5",
+        "e7e6",
+        "c3e4"
+      ],
+      "title": {
+        "en": "Greco #7: Staunton Gambit vs Dutch Defense",
+        "pl": "Greco #7: Gambit Stauntona przeciwko Holenderskiej"
+      },
+      "hint": {
+        "en": "Immediately punish 1... f5 with 2. e4! Nc3 and Bg5!",
+        "pl": "Natychmiast ukarz 1... f5 ruchem 2. e4! Sc3 i Gg5!"
+      },
+      "explanation": {
+        "en": "Immediately punish 1... f5 with 2. e4! Nc3 and Bg5!",
+        "pl": "Natychmiast ukarz 1... f5 ruchem 2. e4! Sc3 i Gg5!"
+      }
+    },
+    {
+      "id": "mj-44",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "easy",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rn1qkbnr/pp2pppp/2p5/3p4/4P1b1/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 2 4",
+      "solution": [
+        "h2h3",
+        "g4f3",
+        "d1f3",
+        "e7e6",
+        "d2d3"
+      ],
+      "title": {
+        "en": "Greco #8: Two Knights Attack vs Caro-Kann",
+        "pl": "Greco #8: Atak w Caro-Kann (Wariant Dwóch Skoczków)"
+      },
+      "hint": {
+        "en": "Win the bishop pair (h3, Qxf3) with an active queen against the Caro-Kann!",
+        "pl": "Zdobądź parę gońców (h3, Hxf3) i aktywnego hetmana przeciwko Caro-Kann!"
+      },
+      "explanation": {
+        "en": "Win the bishop pair (h3, Qxf3) with an active queen against the Caro-Kann!",
+        "pl": "Zdobądź parę gońców (h3, Hxf3) i aktywnego hetmana przeciwko Caro-Kann!"
+      }
+    },
+    {
+      "id": "mj-45",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppp1ppp/5n2/8/4Pp2/2N5/PPPP2PP/R1BQKBNR w KQkq - 0 4",
+      "solution": [
+        "e4e5",
+        "f6g8",
+        "g1f3",
+        "d7d6",
+        "d2d4"
+      ],
+      "title": {
+        "en": "Greco #9: Vienna Gambit Accepted (4. Nf3)",
+        "pl": "Greco #9: Gambit Wiedeński (3. f4 exf4 4. Sf3)"
+      },
+      "hint": {
+        "en": "If Black accepts (3... exf4?), kick the knight back with 4. e5! and seize d4!",
+        "pl": "Jeśli czarne przyjmą gambit (3... exf4?), natychmiast przepędź skoczka 4. e5! i zajmij centrum d4!"
+      },
+      "explanation": {
+        "en": "If Black accepts (3... exf4?), kick the knight back with 4. e5! and seize d4!",
+        "pl": "Jeśli czarne przyjmą gambit (3... exf4?), natychmiast przepędź skoczka 4. e5! i zajmij centrum d4!"
+      }
+    },
+    {
+      "id": "mj-46",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pppp2pp/8/4pp2/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq f6 0 3",
+      "solution": [
+        "f3e5",
+        "d8f6",
+        "d2d4",
+        "d7d6",
+        "e5c4",
+        "f5e4",
+        "b1c3"
+      ],
+      "title": {
+        "en": "Greco #10: Punishing the Latvian Gambit",
+        "pl": "Greco #10: Gambit Łotewski (Kontra 2... f5!)"
+      },
+      "hint": {
+        "en": "Punish 2... f5?! with 3. Nxe5! 4. d4! and 5. Nc4!",
+        "pl": "Ukarz 2... f5?! ruchem 3. Sxe5!, potem 4. d4! i 5. Sc4 z ogromną przewagą rozwoju!"
+      },
+      "explanation": {
+        "en": "Punish 2... f5?! with 3. Nxe5! 4. d4! and 5. Nc4!",
+        "pl": "Ukarz 2... f5?! ruchem 3. Sxe5!, potem 4. d4! i 5. Sc4 z ogromną przewagą rozwoju!"
+      }
+    },
+    {
+      "id": "mj-47",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/ppp2ppp/8/3P4/4p3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 4",
+      "solution": [
+        "d1e2",
+        "g8f6",
+        "d2d3",
+        "d8d5",
+        "f3d2"
+      ],
+      "title": {
+        "en": "Greco #11: Punishing the Elephant Gambit",
+        "pl": "Greco #11: Gambit Słoniowy (Kara 3. Sxe5!)"
+      },
+      "hint": {
+        "en": "Pin the e4-pawn with 4. Qe2! and undermine it with 5. d3!",
+        "pl": "Zwiąż pionka e4 ruchem 4. He2! i podważ go przez 5. d3!"
+      },
+      "explanation": {
+        "en": "Pin the e4-pawn with 4. Qe2! and undermine it with 5. d3!",
+        "pl": "Zwiąż pionka e4 ruchem 4. He2! i podważ go przez 5. d3!"
+      }
+    },
+    {
+      "id": "mj-48",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "solution": [
+        "c1e3",
+        "f8g7",
+        "d1d2",
+        "e8g8",
+        "e3h6"
+      ],
+      "title": {
+        "en": "Greco #12: 150 Attack vs Pirc (Be3+Qd2)",
+        "pl": "Greco #12: Atak 150 przeciwko Pircowi (Ge3+Hd2)"
+      },
+      "hint": {
+        "en": "Build the Be3 + Qd2 battery and trade off Black’s key defender with Bh6!",
+        "pl": "Zbuduj baterię Ge3 + Hd2 i wymień kluczowego obrońcę czarnych ruchem Gh6!"
+      },
+      "explanation": {
+        "en": "Build the Be3 + Qd2 battery and trade off Black’s key defender with Bh6!",
+        "pl": "Zbuduj baterię Ge3 + Hd2 i wymień kluczowego obrońcę czarnych ruchem Gh6!"
+      }
+    },
+    {
+      "id": "mj-49",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/ppp1pp1p/3p1np1/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4",
+      "solution": [
+        "f2f4",
+        "f8g7",
+        "g1f3",
+        "e8g8",
+        "f1d3"
+      ],
+      "title": {
+        "en": "Greco #13: Austrian Attack vs Pirc (4. f4!)",
+        "pl": "Greco #13: Atak Austriacki przeciwko Pircowi (4. f4!)"
+      },
+      "hint": {
+        "en": "Build a massive 3-pawn center (d4-e4-f4) and prepare the e5 breakthrough!",
+        "pl": "Zbuduj potężne centrum z trzech pionków (d4-e4-f4) i szykuj szturm e5!"
+      },
+      "explanation": {
+        "en": "Build a massive 3-pawn center (d4-e4-f4) and prepare the e5 breakthrough!",
+        "pl": "Zbuduj potężne centrum z trzech pionków (d4-e4-f4) i szykuj szturm e5!"
+      }
+    },
+    {
+      "id": "mj-50",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+      "solution": [
+        "f2f4",
+        "e8g8",
+        "g1f3"
+      ],
+      "title": {
+        "en": "Greco #14: Four Pawns Attack vs KID",
+        "pl": "Greco #14: Atak Czterech Pionków (Królewsko-Indyjska)"
+      },
+      "hint": {
+        "en": "Crush with space: c4-d4-e4-f4 followed by Nf3!",
+        "pl": "Zmiażdż przestrzenią: c4-d4-e4-f4 i szybkie Sf3 + Ge2!"
+      },
+      "explanation": {
+        "en": "Crush with space: c4-d4-e4-f4 followed by Nf3!",
+        "pl": "Zmiażdż przestrzenią: c4-d4-e4-f4 i szybkie Sf3 + Ge2!"
+      }
+    },
+    {
+      "id": "mj-51",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqk2r/ppp1ppbp/3p1np1/8/2PPP3/2N5/PP3PPP/R1BQKBNR w KQkq - 0 5",
+      "solution": [
+        "f2f3",
+        "e8g8",
+        "c1e3"
+      ],
+      "title": {
+        "en": "Greco #15: Sämisch Attack vs KID (f3+Be3+Qd2)",
+        "pl": "Greco #15: Atak Sämisch przeciwko Królewsko-Indyjskiej"
+      },
+      "hint": {
+        "en": "Sämisch Attack: 5. f3! secures e4 and prepares Be3 + Qd2 + g4-h4!",
+        "pl": "Atak Sämisch: 5. f3! broni e4 i przygotowuje baterię Ge3 + Hd2 + g4-h4!"
+      },
+      "explanation": {
+        "en": "Sämisch Attack: 5. f3! secures e4 and prepares Be3 + Qd2 + g4-h4!",
+        "pl": "Atak Sämisch: 5. f3! broni e4 i przygotowuje baterię Ge3 + Hd2 + g4-h4!"
+      }
+    },
+    {
+      "id": "mj-52",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "medium",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "solution": [
+        "c1e3",
+        "f8g7",
+        "f2f3",
+        "e8g8",
+        "d1d2"
+      ],
+      "title": {
+        "en": "Greco #16: Yugoslav Attack vs Sicilian Dragon",
+        "pl": "Greco #16: Atak Jugosłowiański przeciwko Smokowi"
+      },
+      "hint": {
+        "en": "The ultimate Dragon killer: Be3, f3, Qd2, O-O-O, and h4-h5!",
+        "pl": "Najsłynniejszy atak na Smoka: Ge3, f3, Hd2, O-O-O i szturm h4-h5!"
+      },
+      "explanation": {
+        "en": "The ultimate Dragon killer: Be3, f3, Qd2, O-O-O, and h4-h5!",
+        "pl": "Najsłynniejszy atak na Smoka: Ge3, f3, Hd2, O-O-O i szturm h4-h5!"
+      }
+    },
+    {
+      "id": "mj-53",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/1p2pppp/p2p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "solution": [
+        "c1e3",
+        "e7e5",
+        "d4b3",
+        "c8e6",
+        "f2f3"
+      ],
+      "title": {
+        "en": "Greco #17: English Attack vs Sicilian Najdorf",
+        "pl": "Greco #17: Atak Angielski przeciwko Najdorfowi"
+      },
+      "hint": {
+        "en": "English Attack: Be3, Nb3, f3, Qd2, and g4 — a World Champion weapon!",
+        "pl": "Atak Angielski: Ge3, Sb3, f3, Hd2 i g4 — broń mistrzów świata!"
+      },
+      "explanation": {
+        "en": "English Attack: Be3, Nb3, f3, Qd2, and g4 — a World Champion weapon!",
+        "pl": "Atak Angielski: Ge3, Sb3, f3, Hd2 i g4 — broń mistrzów świata!"
+      }
+    },
+    {
+      "id": "mj-54",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pp3ppp/3ppn2/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6",
+      "solution": [
+        "g2g4",
+        "h7h6",
+        "h2h4"
+      ],
+      "title": {
+        "en": "Greco #18: Keres Attack vs Sicilian (6. g4!)",
+        "pl": "Greco #18: Atak Keresa w Sycylijskiej (6. g4!)"
+      },
+      "hint": {
+        "en": "Keres Attack: immediate 6. g4!! and 7. h4! storming the kingside!",
+        "pl": "Atak Keresa: natychmiastowe 6. g4!! i 7. h4! z bezpośrednim szturmem na skrzydło królewskie!"
+      },
+      "explanation": {
+        "en": "Keres Attack: immediate 6. g4!! and 7. h4! storming the kingside!",
+        "pl": "Atak Keresa: natychmiastowe 6. g4!! i 7. h4! z bezpośrednim szturmem na skrzydło królewskie!"
+      }
+    },
+    {
+      "id": "mj-55",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq c3 0 2",
+      "solution": [
+        "e7e5",
+        "d4e5",
+        "d5d4",
+        "g1f3",
+        "b8c6",
+        "g2g3",
+        "c8e6",
+        "b1d2"
+      ],
+      "title": {
+        "en": "Greco #19: Albin Countergambit (2... e5!)",
+        "pl": "Greco #19: Gambit Albin Countergambit (2... e5!)"
+      },
+      "hint": {
+        "en": "Sharp Black countergambit: 2... e5! 3. dxe5 d4! driving a wedge into White’s camp!",
+        "pl": "Ostry kontrgambit czarnymi: 2... e5! 3. dxe5 d4!, wbijając klin pionowy w serce białych!"
+      },
+      "explanation": {
+        "en": "Sharp Black countergambit: 2... e5! 3. dxe5 d4! driving a wedge into White’s camp!",
+        "pl": "Ostry kontrgambit czarnymi: 2... e5! 3. dxe5 d4!, wbijając klin pionowy w serce białych!"
+      }
+    },
+    {
+      "id": "mj-56",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 4,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkb1r/pppppppp/5n2/8/2PP4/8/PP2PPPP/RNBQKBNR b KQkq c3 0 2",
+      "solution": [
+        "e7e5",
+        "d4e5",
+        "f6g4",
+        "c1f4",
+        "b8c6",
+        "g1f3",
+        "f8b4",
+        "b1d2"
+      ],
+      "title": {
+        "en": "Greco #20: Budapest Gambit (2... e5!)",
+        "pl": "Greco #20: Gambit Budapeszteński (2... e5!)"
+      },
+      "hint": {
+        "en": "Black counterattack: 2... e5! 3. dxe5 Ng4, Nc6, and Bb4+!",
+        "pl": "Kontratak czarnymi: 2... e5! 3. dxe5 Sg4, Sc6 i Gb4+! z aktywną grą figur!"
+      },
+      "explanation": {
+        "en": "Black counterattack: 2... e5! 3. dxe5 Ng4, Nc6, and Bb4+!",
+        "pl": "Kontratak czarnymi: 2... e5! 3. dxe5 Sg4, Sc6 i Gb4+! z aktywną grą figur!"
+      }
+    },
+    {
+      "id": "mj-57",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pp2pppp/8/3p4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4",
+      "solution": [
+        "c2c4",
+        "g8f6",
+        "b1c3",
+        "e7e6",
+        "g1f3"
+      ],
+      "title": {
+        "en": "Greco #21: Panov-Botvinnik Attack vs Caro-Kann",
+        "pl": "Greco #21: Atak Panowa w Caro-Kann (4. c4!)"
+      },
+      "hint": {
+        "en": "Panov-Botvinnik Attack: 4. c4! breaks open the Caro-Kann for active piece play!",
+        "pl": "Atak Panowa-Botwinnika: 4. c4! rozbija solidną strukturę Caro-Kann i daje aktywną grę figur!"
+      },
+      "explanation": {
+        "en": "Panov-Botvinnik Attack: 4. c4! breaks open the Caro-Kann for active piece play!",
+        "pl": "Atak Panowa-Botwinnika: 4. c4! rozbija solidną strukturę Caro-Kann i daje aktywną grę figur!"
+      }
+    },
+    {
+      "id": "mj-58",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqk2r/2ppbppp/p1n2n2/1p2p3/4P3/1B3N2/PPPP1PPP/RNBQR1K1 b kq - 1 7",
+      "solution": [
+        "e8g8",
+        "c2c3",
+        "d7d5"
+      ],
+      "title": {
+        "en": "Greco #22: Marshall Attack (Black vs Ruy Lopez)",
+        "pl": "Greco #22: Gambit Marshalla (Kontra czarnymi w Hiszpańskiej)"
+      },
+      "hint": {
+        "en": "The famous Marshall Attack: strike 8... d5!! sacrificing a pawn for a fierce kingside attack!",
+        "pl": "Słynny Atak Marshalla: po O-O i c3 uderz 8... d5!!, poświęcając pionka za potężny atak na króla!"
+      },
+      "explanation": {
+        "en": "The famous Marshall Attack: strike 8... d5!! sacrificing a pawn for a fierce kingside attack!",
+        "pl": "Słynny Atak Marshalla: po O-O i c3 uderz 8... d5!!, poświęcając pionka za potężny atak na króla!"
+      }
+    },
+    {
+      "id": "mj-59",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 3,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "r1bqkb1r/pp3ppp/2n1pn2/2pp4/3P1B2/2P1P3/PP1N1PPP/R2QKBNR w KQkq - 1 6",
+      "solution": [
+        "g1f3",
+        "f8d6",
+        "f4g3",
+        "e8g8",
+        "f1d3"
+      ],
+      "title": {
+        "en": "Greco #23: Aggressive London (Ne5 & Qf3)",
+        "pl": "Greco #23: Atak Londyński z szybkim Se5 i Hf3"
+      },
+      "hint": {
+        "en": "Aggressive London: Ngf3, Bg3, and Bd3 aiming at h7!",
+        "pl": "Agresywny Londyn: Sgf3, Gg3 i Gd3 celujący w h7 — gotowy do wbicia Se5 + Hf3!"
+      },
+      "explanation": {
+        "en": "Aggressive London: Ngf3, Bg3, and Bd3 aiming at h7!",
+        "pl": "Agresywny Londyn: Sgf3, Gg3 i Gd3 celujący w h7 — gotowy do wbicia Se5 + Hf3!"
+      }
+    },
+    {
+      "id": "mj-60",
+      "isMagnusAttack": true,
+      "isOpeningTrap": true,
+      "movesToMate": 2,
+      "difficulty": "hard",
+      "openingFamily": "Greco & Gambits",
+      "themes": [
+        "magnusJr",
+        "queenRaid",
+        "attack"
+      ],
+      "fen": "rnbqkbnr/pppp1p1p/8/8/2B1Ppp1/5N2/PPPP2PP/RNBQK2R w KQkq - 0 5",
+      "solution": [
+        "e1g1",
+        "g4f3",
+        "d1f3"
+      ],
+      "title": {
+        "en": "Greco #24: Muzio Gambit (O-O Sacrificing the Knight!)",
+        "pl": "Greco #24: Gambit Królewski z ofiarą na f7 (Muzio!)"
+      },
+      "hint": {
+        "en": "The immortal Muzio Gambit: 5. O-O!! sacrifices a full knight to unleash 6. Qxf3! down the f-file!",
+        "pl": "Nieśmiertelny Gambit Muzio: 5. O-O!! poświęca całego skoczka, aby wbić hetmana 6. Hxf3! po linii f!"
+      },
+      "explanation": {
+        "en": "The immortal Muzio Gambit: 5. O-O!! sacrifices a full knight to unleash 6. Qxf3! down the f-file!",
+        "pl": "Nieśmiertelny Gambit Muzio: 5. O-O!! poświęca całego skoczka, aby wbić hetmana 6. Hxf3! po linii f!"
+      }
+    }
+  ];
+
   if (typeof module !== 'undefined' && module.exports) {
     module.exports = {
       PUZZLES,
@@ -14749,7 +16774,8 @@
       WIN_MATERIAL_PUZZLES,
       DEFENSE_PUZZLES,
       FAMOUS_GAMES,
-      BATTLE_ANALYSES
+      BATTLE_ANALYSES,
+      MAGNUS_ATTACKS
     };
   } else {
     global.PUZZLES = PUZZLES;
@@ -14760,5 +16786,6 @@
     global.DEFENSE_PUZZLES = DEFENSE_PUZZLES;
     global.FAMOUS_GAMES = FAMOUS_GAMES;
     global.BATTLE_ANALYSES = BATTLE_ANALYSES;
+    global.MAGNUS_ATTACKS = MAGNUS_ATTACKS;
   }
 })(typeof window !== 'undefined' ? window : globalThis);
