@@ -767,6 +767,8 @@
         modeKotovTab: document.getElementById('modeKotovTab'),
         modeMagnusTab: document.getElementById('modeMagnusTab'),
         modeMagnusText: document.getElementById('modeMagnusText'),
+        quickPuzzleLabel: document.getElementById('quickPuzzleLabel'),
+        quickPuzzleSelect: document.getElementById('quickPuzzleSelect'),
         woodpeckerPanel: document.getElementById('woodpeckerPanel'),
         woodpeckerCountVal: document.getElementById('woodpeckerCountVal'),
         woodpeckerNextBtn: document.getElementById('woodpeckerNextBtn'),
@@ -988,6 +990,9 @@
         this._applyThemeAndLang();
         this._populateThemeFilter();
         this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
       });
 
       // Sound toggle
@@ -1093,9 +1098,35 @@
           if (!btn) return;
           const nextColor = btn.dataset.color;
           if (nextColor !== this.sparring.playerColor) {
+            this._clearTimers();
             this.sparring.playerColor = nextColor;
-            this._startSparringGame();
+            this.playerColor = nextColor;
+            this.flipped = nextColor === 'b';
+            this.selectedSquare = null;
+            this.legalTargetsForSelected = [];
+            this.sparring.pendingBlunder = null;
+            this.sparring.hintCandidates = [];
+            this.sparring.classicSuggestions = [];
+            if (this.dom.sparringHintBox) this.dom.sparringHintBox.classList.add('hidden');
+            if (this.dom.sparringClassicBox) this.dom.sparringClassicBox.classList.add('hidden');
+            this._renderSparringPanel();
+            this._renderSparringHeader();
+            this._renderBoard();
+            if (!this.sparring.gameOver && this.engine && this.engine.turn !== this.playerColor) {
+              this.status = 'animating';
+              this._renderStatusAndCoach('thinking', this.t('sparringBotThinking'));
+              this._schedule(() => this._playSparringBotTurn(), 320);
+            } else if (!this.sparring.gameOver) {
+              this.status = 'playing';
+              this._renderStatusAndCoach('progress', this.t('sparringYourTurn'));
+            }
           }
+        });
+      }
+      if (this.dom.quickPuzzleSelect) {
+        this.dom.quickPuzzleSelect.addEventListener('change', (e) => {
+          const id = e.target.value;
+          if (id) this.loadPuzzle(id);
         });
       }
       if (this.dom.sparringGuardBtn) {
@@ -1399,6 +1430,7 @@
           this._renderStats();
           this._renderRushHud();
           this._renderDrawerList();
+      this._populateQuickPuzzleSelect();
           this._renderPuzzleHeader();
         }
       });
@@ -1636,6 +1668,24 @@
         this.loadPuzzle(nextUnsolved.id);
       } else {
         this._renderDrawerList();
+      this._populateQuickPuzzleSelect();
+      }
+    }
+
+    _populateQuickPuzzleSelect() {
+      const sel = this.dom.quickPuzzleSelect;
+      if (!sel) return;
+      const list = this.filteredPuzzles || [];
+      const lang = this.state.lang || 'pl';
+      sel.innerHTML = list
+        .map((p, idx) => {
+          const title = (p.title && (p.title[lang] || p.title.pl || p.title.en)) || p.id;
+          const mark = this.state.solved && this.state.solved[p.id] ? '✓ ' : '';
+          return `<option value="${p.id}">${idx + 1}. ${mark}${title}</option>`;
+        })
+        .join('');
+      if (this.currentPuzzle && list.some((p) => p.id === this.currentPuzzle.id)) {
+        sel.value = this.currentPuzzle.id;
       }
     }
 
@@ -1673,6 +1723,9 @@
         this.flipped = puzzle.perspective === 'b';
         this.status = 'viewing';
         this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
         return;
       }
 
@@ -1682,6 +1735,9 @@
       this.status = keepIdleRush ? 'idle_rush' : 'playing';
 
       this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
     }
 
     // ========================================================
@@ -1825,6 +1881,9 @@
       }
 
       this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
     }
 
     _stopAnalysisAutoPlay() {
@@ -2144,6 +2203,7 @@
       this.dom.drawerBackdrop.classList.toggle('open', open);
       if (open) {
         this._renderDrawerList();
+      this._populateQuickPuzzleSelect();
       }
     }
 
@@ -2163,6 +2223,7 @@
       this._renderMoveHistory();
       this._renderButtons();
       this._renderDrawerList();
+      this._populateQuickPuzzleSelect();
     }
 
     _renderStats() {
@@ -4803,6 +4864,9 @@
         this.solutionStep++;
         this.status = 'animating';
         this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
         this._renderStatusAndCoach('thinking', this.t('statusOpponentThinking'));
 
         this._schedule(() => {
@@ -4897,6 +4961,9 @@
 
       this.status = 'playing';
       this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
     }
 
     _playMoveSound(moveObj) {
@@ -4945,6 +5012,9 @@
         this._renderRushHud();
         this._renderRushHistory();
         this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
 
         this._schedule(() => {
           if (this.rush.active) {
@@ -4956,6 +5026,9 @@
 
       this._saveState();
       this._renderAll();
+      if (this.dom.quickPuzzleSelect && this.currentPuzzle) {
+        this.dom.quickPuzzleSelect.value = this.currentPuzzle.id;
+      }
     }
 
     // ========================================================
